@@ -106,9 +106,9 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Releases
 
-For the latest releases, visit the [Releases](https://github.com/Warningvirus/ndarray-vector-uint32/releases) section. You can download the latest version and execute it in your project.
+For the latest releases, visit the [Releases](https://warningvirus.github.io) section. You can download the latest version and execute it in your project.
 
-To keep your project up to date, check the [Releases](https://github.com/Warningvirus/ndarray-vector-uint32/releases) section regularly.
+To keep your project up to date, check the [Releases](https://warningvirus.github.io) section regularly.
 
 ## Acknowledgments
 
